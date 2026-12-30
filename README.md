@@ -39,3 +39,5 @@ pip install -r requirements.txt
 pytest
 ```
 
+## Scope
+I wrote the generation loops, the speculative decoders and the accept rule, with explanations, hints and corrections from Claude (Anthropic's AI model). Claude wrote the model wrapper, tests, benchmarks and charts.
